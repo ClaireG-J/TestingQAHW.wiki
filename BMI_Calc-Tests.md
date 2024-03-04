@@ -49,7 +49,7 @@
   * Inputs:
     * feet: "wrongf"
     * inches: 3
-    * weight(lbs): 175
+    * weight(lbs): 125
   * Expected Output:
     * "Error, invalid input"
 
@@ -60,7 +60,7 @@
   * Inputs:
     * feet: 5
     * inches: "wrongi"
-    * weight(lbs): 175
+    * weight(lbs): 125
   * Expected Output:
     * "Error, invalid input"
 
