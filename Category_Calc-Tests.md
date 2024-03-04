@@ -11,23 +11,26 @@ Boundaries at B-lower/A-upper, C-lower/B-upper, D-lower/C-upper  (
 Test cases: (2 + 1)*3 + 2 = 11 total cases
 E = 0.1
 
+For naming purposes, test cases will be named for which lower end of sub-domains B, C, or D they meet  
+Note: these are also the upper ends of the preceding sub-domain, but the OFF and ON2 tests would exchange places  
+
 For each case:
 * Function receives a BMI value as a parameter
 * Function returns a string containing the category the BMI belongs to
 
-1. B, lower OFF
+1. B-lower OFF
 * Input: 
   * BMI = 18.4
 * Expected Output:
   * "Underweight"
 
-2. A/B, lower ON 1
+2. B-lower ON 1
 * Input: 
   * BMI = 18.5
 * Expected Output:
   * "Normal Weight"
 
-3. A/B, lower ON 2
+3. B, lower ON 2
 * Input: 
   * BMI = 18.6
 * Expected Output:
@@ -39,19 +42,19 @@ For each case:
 * Expected Output:
   * "Normal Weight"
 
-5. B/C, upper OFF
+5. C-lower OFF
 * Input: 
   * BMI = 24.9
 * Expected Output:
   * "Normal Weight"
 
-6. B/C, upper ON 1
+6. C-lower ON 1
 * Input: 
   * BMI = 25
 * Expected Output:
   * "Overweight"
 
-7. B/C, upper ON 2
+7. C-lower ON 2
 * Input: 
   * BMI = 25.1
 * Expected Output:
@@ -63,19 +66,19 @@ For each case:
 * Expected Output:
   * "Overweight"
 
-8. C/D, upper OFF
+9. D-lower OFF
 * Input: 
   * BMI = 29.9
 * Expected Output:
   * "Overweight"
 
-8. C/D, upper ON 1
+10. D-lower ON 1
 * Input: 
   * BMI = 30
 * Expected Output:
   * "Obese"
 
-9. C/D, upper ON 2
+11. D-lower ON 2
 * Input: 
   * BMI = 30.1
 * Expected Output:
